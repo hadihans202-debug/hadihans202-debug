@@ -6,6 +6,7 @@ I work on AI operations at HL Pro Tools. I review 250+ AI support interactions p
 
 | Project | Try this |
 | --- | --- |
+| [Briefwork Agent](https://hadihans202-debug.github.io/briefwork-agent/) | Give the agent a task and source notes. Follow the searches, citations, and handoff check, or replay a verified Ollama run. |
 | [Marketplace Resolution Pilot](https://hadihans202-debug.github.io/marketplace-resolution-pilot/) | Preview a duplicate-charge request, approve the simulated refund, and read the audit trail. |
 | [Export Review Desk](https://hadihans202-debug.github.io/export-review-desk/) | Load the inventory example. Check a duplicate key, approve one field, and export a corrected CSV. |
 
