@@ -1,23 +1,25 @@
 # Abdul Hadi
 
-AI Operations Coordinator at HL Pro Tools. My work spans AI conversation QA, support workflows, CRM automation, and release checks. I review 250+ AI interactions weekly and track failures so teams can reproduce and verify fixes.
+I work on AI operations at HL Pro Tools. I review 250+ AI support interactions per week, investigate workflow failures, and turn recurring problems into checks people can run again.
 
-## Try these first
+## Browser demos
 
-| If you want to see… | Start here |
+| Project | Try this |
 | --- | --- |
-| How an AI support workflow moves from shadow testing to audited decisions | **[Marketplace Resolution Pilot](https://github.com/hadihans202-debug/marketplace-resolution-pilot)** · [Open the implementation brief](https://github.com/hadihans202-debug/marketplace-resolution-pilot/releases/latest/download/Marketplace-Resolution-Pilot-Brief.html) |
-| What happens after a tool call times out and may have already written to a provider | **[Action Recovery Workbench](https://github.com/hadihans202-debug/action-recovery-workbench)** · [Open the fault-drill report](https://github.com/hadihans202-debug/action-recovery-workbench/releases/latest/download/Action-Recovery-Fault-Drills.html) |
-| How a mapping change affects webhook deliveries | **[Webhook Contract Studio](https://github.com/hadihans202-debug/webhook-contract-studio)** · [Download the offline app](https://github.com/hadihans202-debug/webhook-contract-studio/releases/latest/download/Webhook-Contract-Studio.html) |
+| [Marketplace Resolution Pilot](https://hadihans202-debug.github.io/marketplace-resolution-pilot/) | Preview a duplicate-charge request, approve the simulated refund, and read the audit trail. |
+| [Export Review Desk](https://hadihans202-debug.github.io/export-review-desk/) | Load the inventory example. Check a duplicate key, approve one field, and export a corrected CSV. |
 
-## More projects
+## Agent workflows and QA
 
-- **[Support Agent Release Checks](https://github.com/hadihans202-debug/support-agent-release-checks)** compares candidate agent traces and exports JUnit release-gate results.
-- **[CRM Agent Fault Lab](https://github.com/hadihans202-debug/crm-agent-fault-lab)** replays workflow failures and reruns the failed cases with their setup.
-- **[Support QA Desk](https://github.com/hadihans202-debug/support-qa-desk)** turns reviewed failures and cited transcript lines into evaluation datasets.
-- **[Roman Urdu Support Router](https://github.com/hadihans202-debug/roman-urdu-support-router)** routes Roman Urdu and English requests with a human review queue. [Download the offline app](https://github.com/hadihans202-debug/roman-urdu-support-router/releases/latest/download/Roman-Urdu-Support-Router.html).
-- **[Pakistan HEC Policy Assistant](https://github.com/hadihans202-debug/pakistan-hec-policy-assistant)** retrieves page citations from pinned HEC publications and tests retrieval against labeled questions.
-- **[Glass Desktop](https://github.com/hadihans202-debug/glass-desktop)** is a Windows desktop shell and optional G-Helper companion built in C#.
+- Trace a scope change through Support and Builder, or resume a saved draft with a replacement worker. [Agent Handoff Lab](https://github.com/hadihans202-debug/agent-handoff-lab)
+- Reconcile a tool call that timed out after writing and verify that it did not write twice. [Action Recovery Workbench](https://github.com/hadihans202-debug/action-recovery-workbench)
+- Compare agent traces and export JUnit results for a CI release gate. [Support Agent Release Checks](https://github.com/hadihans202-debug/support-agent-release-checks)
+- Replay workflow failures and rerun the failed cases with their original setup. [CRM Agent Fault Lab](https://github.com/hadihans202-debug/crm-agent-fault-lab)
+- Review support failures and export cited excerpts as regression cases. [Support QA Desk](https://github.com/hadihans202-debug/support-qa-desk)
 
-The support demos use synthetic examples. The HEC project uses public source documents.
+## More tools
 
+- Compare webhook contracts and export the shortest replay that still reproduces a pinned failure. [Webhook Contract Studio](https://github.com/hadihans202-debug/webhook-contract-studio)
+- Route Roman Urdu and English support requests, then correct and export the human labels. [Roman Urdu Support Router](https://github.com/hadihans202-debug/roman-urdu-support-router)
+- Find a page citation in two selected public higher-education policies. [Pakistan HEC Policy Assistant](https://github.com/hadihans202-debug/pakistan-hec-policy-assistant)
+- Build an experimental C# desktop shell for Windows and an optional companion for G-Helper. [Glass Desktop](https://github.com/hadihans202-debug/glass-desktop)
